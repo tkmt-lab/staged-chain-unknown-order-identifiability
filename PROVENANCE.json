@@ -152,8 +152,8 @@
     },
     {
       "copy": "upper/SOURCE-MAP.json",
-      "bytes": 64281,
-      "sha256": "21beacf5e5c9fb10d6d364aa487362c6a7843f10fe95e8fb0c79a1567e01ebae"
+      "bytes": 64417,
+      "sha256": "a936b540b5ad73931a7a717b58c0582ad2e7a743f60049d32ea88f69df5858ea"
     },
     {
       "copy": "upper/sources/b15-close-2026-11-09/INPUT.json",
@@ -207,8 +207,8 @@
     },
     {
       "copy": "upper/sources/verify-b13-blind-2026-11-09/lower_proof.md",
-      "bytes": 8232,
-      "sha256": "b8b4e688ed269715bf3d6ef2070927bd8b9e6fd1559e55077dcca918832917b5"
+      "bytes": 8241,
+      "sha256": "e5bc939b40dcf5bc13bc3bfdb863cb4798a8fcfe1147d03ced7081e8ad3ee0fe"
     },
     {
       "copy": "upper/sources/verify-b13-blind-2026-11-09/stage2/coverage/AUDIT.md",

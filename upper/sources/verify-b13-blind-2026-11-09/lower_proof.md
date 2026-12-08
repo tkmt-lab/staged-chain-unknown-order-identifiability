@@ -2,7 +2,7 @@
 
 # Independent blind lower bound: B_min(1,3) >= 11
 
-Input: `studies/R044/blind/INPUT.json`, SHA256
+Input: blinded verification input specification, SHA256
 `86dca53623397e754b047ffa8dc8a139316986f08d1092cc826433f8c9510a86`,
 read at 2026-11-08 20:25:49 UTC. No prior research, notes, mappings,
 reports, code, or proposed witness was consulted. After deriving the

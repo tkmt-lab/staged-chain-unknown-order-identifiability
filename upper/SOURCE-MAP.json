@@ -1140,10 +1140,11 @@
     {
       "path": "upper/sources/verify-b13-blind-2026-11-09/lower_proof.md",
       "source_sha256": "cb68268f1c6deaaa159337d9dea683da73cbc3da2811daed697f71bda2934db0",
-      "sha256": "b8b4e688ed269715bf3d6ef2070927bd8b9e6fd1559e55077dcca918832917b5",
-      "bytes": 8232,
+      "sha256": "e5bc939b40dcf5bc13bc3bfdb863cb4798a8fcfe1147d03ced7081e8ad3ee0fe",
+      "bytes": 8241,
       "changes": [
-        "Public repair: metadata-only or editorial prefix; see REPAIR-RECORD.json and upper/HISTORICAL-REFERENCES.md."
+        "Public repair: metadata-only or editorial prefix; see REPAIR-RECORD.json and upper/HISTORICAL-REFERENCES.md.",
+        "Public repair (v1.2.0): replaced internal workspace path prefix with neutral label; SHA-256 and mathematical text unchanged."
       ],
       "before_public_repair_sha256": "cb68268f1c6deaaa159337d9dea683da73cbc3da2811daed697f71bda2934db0"
     },
