@@ -1,5 +1,5 @@
 {
-  "status": "v1.1.0",
+  "status": "v1.2.0",
   "main_theorem": "W",
   "claims": [
     {
@@ -40,7 +40,7 @@
     {
       "id": "FJ",
       "statement": "For every real N>0, output-germ B_N(1,m) equals 4,8,11,15 for m=1,2,3,4 in the positive Hurwitz Metzler compartment feedback class; upper bounds include nonminimal realizations and lower witnesses are minimal.",
-      "proof": "paper.tex section 7; finite-jet elimination certificates",
+      "proof": "paper.tex section 7, first four entries of Theorem 7.1 and their finite-jet certificates. The fifth entry is recorded under finite_jet_extensions for pair [1,5].",
       "integration_review": {
         "status": "accepted",
         "scope": "seven-item nonblind integration review; inherited global certificates, not a new full global recomputation",
@@ -77,8 +77,8 @@
   "fresh_reader_of_integrated_draft": "MINOR at d3a842293; both requested expository corrections applied; post-revision referee review not claimed",
   "checks": "five unchanged programs; finite algebra only",
   "publication": {
-    "version": "1.1.0",
-    "date": "2026-11-26",
+    "version": "1.2.0",
+    "date": "2026-12-08",
     "repository": "https://github.com/tkmt-lab/staged-chain-unknown-order-identifiability"
   },
   "finite_jet_scope": {
@@ -92,8 +92,11 @@
     "does_not_recover": "arbitrary physical realizations in the larger class",
     "not_claimed": [
       "uniform bound for unbounded competitor order",
-      "sharpness for weighted-chain m=2,3,4",
-      "finite samples or noisy estimation"
+      "sharpness for weighted-chain orders 2 through 5",
+      "finite samples or noisy estimation",
+      "general recovery of rates and all physical states in the broader compartment class",
+      "minimum sufficient order within the (1,5) common-initial-susceptibility branch",
+      "a uniform formula for m>=6 or a growth law for B_N(1,m)"
     ],
     "quick_replay": "upper4 and lower4/8/11/15 only",
     "global_certificate_packaging": "Bundled adopted U8/U11/U15 proof routes, certificate inputs and checkers: upper/README.md; SHA256 manifest. Full recomputation was not performed during packaging."
@@ -105,11 +108,13 @@
         5
       ],
       "lower": 18,
-      "upper": 42,
-      "optimal": false,
+      "upper": 18,
+      "optimal": true,
       "N": "every real N>0",
-      "verification": "lower: first-stage separate witness implementation with prior-summary exposure, then nonblind comparison; upper: established in nonblind second stage, first stage undecided; resource-procedure reservation recorded",
-      "evidence": "extensions/README.md"
+      "verification": "Three single-verifier staged checks with prior exposure and nonblind comparisons. Lower: same-root cyclic realization and exact feedback recurrence. Equal S0: order 17 suffices by squarefreeness and uniqueness. Unequal S0: order 18 requires four equations with no admissible common zero. Finite certificates accompany prose proofs.",
+      "evidence": "extensions/sharp15/REPRODUCE.md",
+      "common_S0_sufficient_order": 17,
+      "statement": "For all positive pairs in the specified class, equality through order 18 implies equal analytic output germs, including for nonminimal realizations. At each N a pair minimal on both sides agrees through order 17 and differs at order 18."
     },
     {
       "pair": [

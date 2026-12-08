@@ -6,6 +6,9 @@ import json
 from pathlib import Path
 import re
 import tempfile
+import sys
+
+sys.dont_write_bytecode = True
 import reproduce
 
 ROOT = Path(__file__).resolve().parent
@@ -13,13 +16,17 @@ ROOT = Path(__file__).resolve().parent
 
 def main():
     checks = []
-    n = reproduce.integrity(ROOT)
-    checks.append('manifest hashes match')
+    try:
+        n = reproduce.integrity(ROOT)
+    except ValueError as exc:
+        raise SystemExit('FAIL: ' + str(exc)) from None
+    checks.append('manifest filenames and hashes match')
     provenance = json.loads((ROOT/'PROVENANCE.json').read_text())
     for entry in provenance['inputs']:
         b = (ROOT/entry['copy']).read_bytes()
-        assert len(b) == entry['bytes']
-        assert hashlib.sha256(b).hexdigest() == entry['sha256']
+        for field, actual in (('bytes', len(b)), ('sha256', hashlib.sha256(b).hexdigest())):
+            if actual != entry[field]:
+                raise SystemExit(f"PROVENANCE.json {entry['copy']} {field}: recorded {entry[field]}, measured {actual}")
     checks.append('all pinned input and checker copies match provenance')
     tex = (ROOT/'paper.tex').read_text()
     labels = re.findall(r'\\label\{([^}]+)\}', tex)

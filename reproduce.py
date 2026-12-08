@@ -9,6 +9,7 @@ import hashlib
 import json
 import os
 from pathlib import Path
+import re
 import resource
 import shutil
 import subprocess
@@ -28,17 +29,70 @@ def scientific(value):
     return value
 
 
+OUTPUT_MARK = '.baseline-output'
+OUTPUT_FORMAT = b'five baseline checks, format 1\n'
+
+
+def baseline_outputs():
+    names = {OUTPUT_MARK, 'summary.json', 'darboux/independent-results.json'}
+    for job in NAMES:
+        for filename in (job + '.py', 'stdout.txt', 'stderr.txt', 'result.json'):
+            names.add(job + '/' + filename)
+    return names
+
+
 def integrity(root):
-    count = 0
-    for line in (root/'MANIFEST.sha256').read_text().splitlines():
-        expected, name = line.split('  ', 1)
-        p = root/name
-        if p.is_symlink() or not p.is_file():
-            raise ValueError('missing or linked manifest entry: '+name)
-        if hashlib.sha256(p.read_bytes()).hexdigest() != expected:
-            raise ValueError('hash mismatch: '+name)
-        count += 1
-    return count
+    manifest = root / 'MANIFEST.sha256'
+    if manifest.is_symlink() or not manifest.is_file():
+        raise ValueError('missing or linked manifest: MANIFEST.sha256')
+    entries = {}
+    errors = []
+    for line in manifest.read_text(encoding='utf-8').splitlines():
+        digest, sep, name = line.partition('  ')
+        if not sep or not re.fullmatch('[0-9a-f]{64}', digest) or not name:
+            errors.append('invalid manifest line: ' + line)
+        elif name == manifest.name or name.split('/')[0] in ('build', '.git'):
+            errors.append('reserved manifest entry: ' + name)
+        elif name in entries:
+            errors.append('duplicate: ' + name)
+        else:
+            entries[name] = digest
+
+    payload = set()
+    generated = set()
+    def scan(directory):
+        if directory == root/'build' or root/'build' in directory.parents:
+            marker = directory / OUTPUT_MARK
+            if (not marker.is_symlink() and marker.is_file()
+                    and marker.stat().st_size == len(OUTPUT_FORMAT)
+                    and marker.read_bytes() == OUTPUT_FORMAT):
+                generated.update(directory / name for name in baseline_outputs())
+        for path in directory.iterdir():
+            name = path.relative_to(root).as_posix()
+            if path == manifest:
+                continue
+            if path.is_symlink():
+                errors.append('linked entry: ' + name)
+            elif (name == '.git' and shutil.which('git') and
+                  subprocess.run(['git', 'rev-parse', '--resolve-git-dir', str(path)],
+                                 stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL).returncode == 0):
+                continue
+            elif path.is_dir():
+                scan(path)
+            elif not path.is_file():
+                errors.append('nonregular entry: ' + name)
+            elif path not in generated:
+                payload.add(name)
+
+    scan(root)
+    errors.extend('missing: ' + name for name in sorted(entries.keys() - payload))
+    errors.extend('unregistered: ' + name for name in sorted(payload - entries.keys()))
+    for name in sorted(entries.keys() & payload):
+        if hashlib.sha256((root/name).read_bytes()).hexdigest() != entries[name]:
+            errors.append('hash mismatch: ' + name)
+    if errors:
+        raise ValueError('\n'.join(errors))
+    return len(entries)
 
 
 def limits():
@@ -50,6 +104,8 @@ def run(output):
         raise ValueError('assertions must be enabled; do not use -O')
     count = integrity(ROOT)
     output.mkdir(parents=True, exist_ok=True)
+    if output == ROOT/'build' or ROOT/'build' in output.parents:
+        (output/OUTPUT_MARK).write_bytes(OUTPUT_FORMAT)
     start = time.perf_counter()
     records = []
     env = dict(os.environ, PYTHONDONTWRITEBYTECODE='1', PYTHONNOUSERSITE='1')

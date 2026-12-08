@@ -1,31 +1,24 @@
 \section{Further fixed-order bounds}\label{sec:fjextension}
 For the same positive compartment class and the same physical time used
-in Section~7, the following bounds hold for every common real population
+in Section~\ref{sec:finitejet}, the following bounds hold for every common real population
 $N>0$:
 \[
-18\le B_{\min}(1,5)\le42,\qquad
+B_N(1,5)=18,\qquad
 10\le B_{\min}(2,2)\le75,\qquad B_{\min}(2,3)\le278.
 \]
 On the $(2,3)$ branch where the two initial susceptible states coincide,
-order $30$ suffices. These statements are bounds, not optimal values.
+order $30$ suffices. Optimality remains open here for $(2,2)$ and $(2,3)$.
 The previously proposed lower bound $10$ for $(2,3)$ has not been
 rechecked in this extension and is not adopted here as a verified bound.
 The upper bounds cover nonminimal realizations; the two adopted lower
 witnesses are minimal on both sides. The object recovered is the output
 germ, not an arbitrary physical realization in the larger class.
 
-The lower bound $18$ uses a certified root of three contact equations,
-a positive five-state realization with a cyclic three-state block,
-exact agreement through derivative $17$, and a nonzero derivative-$18$
-difference. The upper bound $42$ returns to the original five-order
-Cayley--Hamilton residual: contact gives order at least $38$ in a
-$50$-dimensional exponential-polynomial space. Degree-$11$
-interpolation leaves two free coefficients. The next two logarithmic
-layers give necessary equations without discarding degenerate pivots;
-three certified integer resultants have common gcd $1$ over $\mathbb Q$.
-The remaining equal-susceptibility branch yields a closed analytic ODE.
-The complete argument, three certificates and both exact checkers are
-bundled under \texttt{extensions/u42/}.
+Theorem~\ref{thm:fjsharp} gives the exact value for $(1,5)$.
+Section~\ref{sec:fjfive} constructs the minimal pair, proves sufficiency
+on the equal-susceptibility branch, and excludes order-$18$ contact on
+the other branch. The earlier upper bound of $42$ and its certificates
+are retained under \texttt{extensions/u42/}.
 
 For $(2,2)$, the lower witness agrees through order $9$ and differs at
 order $10$. The upper bound uses a universal residual resultant in an

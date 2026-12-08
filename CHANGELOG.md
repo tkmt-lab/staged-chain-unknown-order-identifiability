@@ -1,3 +1,11 @@
+# 1.2.0
+
+Release date (YYYY-MM-DD) 2026-12-08
+
+- Section 7 now determines the sharp output-germ order for one versus five infection states. The former interval 18–42 closes at 18 for every common known population. The equal-initial-susceptibility branch has sufficient order 17. The weighted-chain corollary covers competitors of orders one through four.
+- The five-state supplement includes the two upper-bound branches, the lower witness, a bounded replay and the inventory of its inputs. The guide distinguishes the saved projection records from full regeneration.
+- The packet checks cover the manifest in both directions and inspect the inventoried archive. The README explains which provenance fields a reader can check using the distributed files.
+
 # 1.1.0 — 2026-11-26
 
 - Add the fixed-order finite-jet synthesis, its restricted weighted-chain corollary, and bounded certificate replay entry; integration review and full upper-certificate packaging are recorded separately.

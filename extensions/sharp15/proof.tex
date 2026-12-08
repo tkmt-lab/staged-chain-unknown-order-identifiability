@@ -1,0 +1,192 @@
+\paragraph{A minimal pair agreeing through order 17.}
+At population $100$ take $\beta_L=C_L=S_L(0)=1$, $K_L=k<0$ and
+$X_L(0)=r>0$. As in Lemma~\ref{lem:fjcontact}, put $q=S_L+h$ and
+$z=y_L/q$, with $S_R(0)=1+h$. Seek a monic quintic $D$ and a numerator
+$V$ of degree at most four. Write $R_j$ for derivative $j$ at zero of
+$D(\partial)z-V(\partial)y_L$. On a rational box in $(h,k,r)$ the first
+ten equations $R_0=\cdots=R_9=0$ determine all ten coefficients by
+linear elimination. For $G=(R_{10},R_{11},R_{12})$, an invertible
+preconditioner $M$ makes $x\mapsto x-MG(x)$ a contraction of that box
+strictly into itself. In the maximum norm the radius is $10^{-110}$, the center correction is
+less than $4.220\cdot10^{-179}$ and the contraction bound is less than
+$5.144\cdot10^{-72}$. Its fixed point solves the last three equations.
+
+At this same point $D$ has three negative real roots and a nonreal
+conjugate pair. They are the poles of the minimal transfer function.
+One real root and the conjugate pair give a cyclic three-state Metzler
+block. The two remaining roots complete the five-state realization.
+With $\beta_R$ the leading coefficient of $V$, the first five Laurent
+coefficients of $V/(\beta_R D)$ at infinity determine $C_R$ and give
+$C_Re_1=1$. Driving the right linear system with $y_L$, match the
+first five derivatives of $\beta_R C_R X$ to those of $z$ to determine
+$X_R(0)$. Interval bounds certify stability, the column sums, positivity
+of the required rates, weights and initial states, and nonzero
+controllability and observability determinants. The forced output
+satisfies the monic equation with input numerator $V$. The thirteen
+residual equalities and the five initial moments therefore give equality
+through order $17$ by recurrence. Closing the feedback in
+Lemma~\ref{lem:fjcontact} gives, by~\eqref{eq:fjnext},
+\[
+ j^{17}y_L=j^{17}y_R,\qquad
+ y_L^{(18)}(0)-y_R^{(18)}(0)=(1+h)R_{13}
+ \in 10^{32}(-1.743,-1.742).
+\]
+Both realizations are minimal. By Lemma~\ref{lem:fjscale}, multiplying
+the states and outputs by $a=N/100$ and dividing both infection rates
+by $a$ multiplies every derivative difference by $a$ in physical time.
+Thus every population has a witness whose first difference is of order $18$.
+
+\paragraph{Equal initial susceptible states.}
+Take any admissible pair in~\eqref{eq:fjquantifier} with $m=5$ and
+$h=0$. Here agreement through order $17$ suffices. Write $u$ for physical
+time, $\partial=d/du$ and $\gamma=-K_L>0$. Drive the right linear
+system from its own initial state with $y_L$, obtaining $Z$.
+Since $y_R-y_L=O(u^{18})$, integration and variation of constants give
+$S_R-S_L,X_R-Z=O(u^{19})$. Dividing by the positive susceptible state gives
+$e=(\beta_L/\beta_R)X_L-C_R Z=O(u^{18})$. Put
+$Q(s)=\det(sI-K_R)$ and $A(s)=C_R\operatorname{adj}(sI-K_R)e_1$.
+The adjugate identity and $y_L=(\partial+\gamma)X_L$ give
+\[
+ Q(\partial)e=P_*(\partial)X_L=O(u^{13}),\qquad
+ P_*(s)=(\beta_L/\beta_R)Q(s)-(s+\gamma)A(s).
+\]
+To see why this forces $P_*=0$, put $s=\beta_L S_L/\gamma$,
+$i=\beta_L X_L/\gamma$, $x=\log(s(0)/s)$ and $v=x-i(0)-s(0)$.
+Then $dx/d(\gamma u)=i>0$, $i=-v-s$ and
+$\partial_x=\partial_v-s\partial_s$ along the trajectory.
+Writing $P_*(\gamma z)=\sum c_j z^j$, division by $i$ gives
+$\sum c_j f_j=O(x^{13})$, where $f_j=i^{-1}(d/d(\gamma u))^ji$. Thus
+\[
+ f_0=1,\qquad f_{j+1}=(s-1)f_j+(-v-s)\partial_x f_j .
+\]
+If $\deg P_*=n\ge1$, the operator
+$L_n=\partial_x\prod_{p=1}^{n-1}(\partial_x+p)^{n-p}$ kills all
+$f_j$ with $j<n$. Indeed their nonconstant monomials $s^p v^a$
+have $p\ge1$ and $p+a\le j$. The five recursions give
+$g_n=L_nf_n\in\Q[s]$ with $\gcd(g_n,g_n')=1$ for $1\le n\le5$.
+The respective operator orders are $1,2,4,7,11$, so $c_ng_n(s(x))$
+vanishes to order at least two. As $ds/dx=-s\ne0$, this would give
+a repeated root. A nonzero constant $P_*$ also contradicts $X_L(0)>0$.
+Thus $Q(\partial)e=0$. Its five zero initial derivatives give $e=0$,
+and $(S_L,Z)$ solves the right feedback equations with their actual
+initial data. Local uniqueness gives $[y_L]_0=[y_R]_0$. The minimum
+order on the branch $h=0$ remains undetermined.
+
+\paragraph{Unequal initial susceptible states.}
+Use the common normalization above Lemma~\ref{lem:fjelim} and write
+$\tau=\beta_L S_L(0)u$. Now $S_L(0)=\beta_L=1$, $S_R(0)=H=1+h$,
+$k=K_L$ and $t=r/H$, where $r=X_L(0)$. The letter $t$ here denotes
+an initial-data coordinate. Suppose $h\ne0$ and the jets through order
+$18$ coincide. Put $V=\beta_R C_R\operatorname{adj}(sI-K_R)e_1$ as
+a polynomial in $s$, and $D(s)=\det(sI-K_R)$. The adjugate identity and $q-S_R=O(\tau^{20})$
+give $D(\partial_\tau)z-V(\partial_\tau)y_L=O(\tau^{14})$.
+The characteristic polynomial $D$ is monic even for a nonminimal right
+realization. The eleven columns $z^{(4)},\ldots,z,-y_L^{(4)},\ldots,
+-y_L,z^{(5)}$ (derivatives in $\tau$) thus have a common nonzero
+coefficient vector annihilated by derivative rows $0,\ldots,13$.
+
+Multiply each column by the unit $q^6/y_L$ and take the rows in the
+local coordinate $x=\log S_L$. The common kernel persists. The determinant
+of rows $0,\ldots,10$ and its first three $x$-derivatives vanish, since
+each term uses rows of index at most $13$. At $S_L=1$ the determinant
+equals $14155776\,h^5H^{15} F_0(h,k,t)$. The column degrees sum to $85$. At $S_L=1$,
+Euler's identity turns $d/dx$ on this homogeneous determinant into
+$85+V_0$, where $V_0=-h\partial_h-k\partial_k-(r+1+k)\partial_r$.
+In coordinates $(h,k,t)$ the vector field $HV_0$ becomes $W$ below.
+Successively removing units and lower terms already zero gives
+\[
+ F_0=F_1=F_2=F_3=0,\qquad F_i=W^iF_0,\qquad
+ W=-hH\partial_h-kH\partial_k-(t+1+k)\partial_t .
+\]
+No minor is divided out. Agreement through order $17$ gives only thirteen
+rows by this argument and forces only the first three equations.
+
+\paragraph{Excluding an interior common zero.}
+Write $U_i$ for the Sylvester determinant of $(F_0,F_i)$ in $t$ with
+degrees fixed at $(19,19)$, for $1\le i\le3$. Evaluation at a finite
+common root annihilates every row polynomial, even if a leading
+coefficient vanishes. Translating $t=u-1$ preserves the determinant.
+Weight each nonzero entry of the translated matrix by its lowest
+$k$-exponent. The minimum weight of a permutation term is $106$ in
+each of the three matrices. Thus $k^{106}$ divides every term in the
+integer determinant and $A_i=U_i/k^{106}$ lies in $\mathbb Z[h,k]$.
+At a common zero with $k\ne0$ all three $A_i$ vanish. The same evaluation
+argument in $k$, now with degrees fixed at $(477,477)$, gives
+$G_j(h)=\operatorname{Res}_k(A_1,A_j)=0$ for $j=2,3$.
+
+For $G_2$, the integer reconstruction of $A_1,A_2$ uses a prime product
+exceeding twice the coefficient bound. Their Newton polygons at $0$ and
+infinity give $\operatorname{ord}_0 G_2\ge62354$ and $\deg G_2\le1374408$
+by the root product formula for the resultant. At $H=1+h=0$ both
+polynomials have a factor $H^{400}$. Homogeneity of the determinant
+contributes $400(477+477)$ to $\operatorname{ord}_{-1}G_2$.
+The two quotients retain degree $477$ at $H=0$ and have the same monic
+specialization. For roots in the same residue class $\kappa$, their
+difference has valuation at least the smaller of their valuations
+relative to $\kappa$. Apply this bound using the local Newton polygons in
+the coordinates $k$ and $k/(1-H)$, which differ by a unit factor.
+For each irreducible factor, multiply the stronger bound by its degree
+to count the conjugate roots. The contributions sum to $3254$. Thus $\operatorname{ord}_{-1}G_2\ge384854$.
+At $p=23068673$ the degree and both orders attain these bounds.
+Reduction can only lower degree and raise vanishing orders, so all
+three bounds are equalities over $\mathbb Q$.
+
+Suppose there is a complex solution with $hHkt\ne0$. Adjoining an inverse
+for $hHkt$, the weak Nullstellensatz gives an algebraic solution, which
+we view in a finite extension of $\mathbb Q_p$. The integer polynomial
+$G_2/(h^{62354}H^{384854})$ has unit leading coefficient and unit values
+at $0,-1$. Hence its root $h$ is integral and $\bar h\ne0,-1$.
+Independently, the reduction of $G_3$ has degree $1383471$, so it is nonzero.
+Since both projections vanish at $h$ and the two boundary factors are
+units there, $\bar h$ is a root of the gcd after stripping their powers
+from each projection over $\mathbb F_p$. This implication uses only the
+modular orders of $G_3$. The gcd has degree $196$ and its square-free
+part has degree $91$. In the residue field of each factor, at least one
+$A_i$ has unit leading coefficient in $k$ and at least one has unit
+constant coefficient. Thus $k$ is a unit, and the fiber gcd is linear.
+After substituting its root, a unit leading coefficient among the $F_i$
+makes $t$ integral and their monic gcd is $t$. This leaves $91$
+geometric points, all with $\bar t=0$.
+
+At each point put $j=\min\{i:W^iF_0\ne0\bmod p\}$, with $4\le j\le9$.
+The stored triangular equations $K(k)=0$ and $L(k,h)=0$ hold at the
+residue point. Their coefficient denominators and the derivatives $K'(k)$
+and $\partial_hL(k,h)$ are units there. Hensel lifting first $k$ and
+then $h$ gives a point $(h_*,k_*,0)$ in the same class. In
+$(\mathbb Q[k]/(K))[h]$, $L$ divides $W^iF_0(h,k,0)$ for $i<j$.
+Thus those values vanish exactly at the lift and $W^jF_0$ is a unit.
+
+The Jacobian of $(F_0,F_1)$ in $(h,k)$ is invertible at the lift.
+Solving coefficient by coefficient gives a curve $(h(t),k(t))$ over the
+valuation ring, unique in this residue class for each $t$ of positive
+valuation. Along the formal $W$-trajectory from the lift, the flow
+parameter $s$ satisfies $t(s)=(Wt)_*s+O(s^2)$ with
+$(Wt)_*=-(1+k_*)$ a unit. We may therefore use $t$ as parameter in the
+jets through order $j$ (all factorials through $j!$ are units).
+The Taylor coefficients in $s$ of $F_i$ are $(W^{i+n}F_0)_*/n!$
+at degree $n$. In particular $F_0,F_1$ vanish modulo $t^{j-1}$ on
+the trajectory. The invertible Jacobian gives uniqueness also modulo
+$t^{j-1}$, so its $(h,k)$ coordinates agree to that precision with
+the curve. Hence on the curve, as on the trajectory, the first term of $F_3$ has degree $j-3$ and
+coefficient $(W^jF_0)_*/((j-3)!(Wt)_*^{j-3})$, a unit.
+On the curve $F_3$ is therefore $t^{j-3}$ times a unit series,
+which cannot vanish at nonzero $t$ of positive valuation.
+This excludes common zeros throughout the admissible real domain $h>-1$, $h\ne0$, $k<0$, $t>0$.
+The projection and local certificates are recorded in
+\path{unequal-susceptibility-hne0/RESULT.json} and explained in the
+adjacent \path{ELIMINATION.md} in the sharp-order evidence archive.
+
+\paragraph{Conclusion and certificates.}
+Agreement through order $18$ therefore forces $h=0$, where the germs coincide. This gives the upper bound at every
+positive point of~\eqref{eq:fjmodel}. The minimal witness rules out every
+order below $18$ at the same $N$. Together these prove the fifth entry
+of Theorem~\ref{thm:fjsharp}.
+
+The witness verifier knew the order and the cyclic construction. The
+verifier for $h=0$ had seen an earlier residual construction, and the
+verifier for $h\ne0$ knew the equations and expected residue count.
+Each worked individually before a nonblind comparison. Finite checks
+certify the interval and algebraic steps. The recurrence, local
+uniqueness and lifting arguments supply the implications for analytic
+outputs. The inputs and replay instructions are given in
+\path{extensions/sharp15/REPRODUCE.md}.

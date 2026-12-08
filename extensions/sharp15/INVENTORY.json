@@ -1,0 +1,562 @@
+{
+  "input_revision": "697555430c19bf926c8456950bfd8981ff6dc427",
+  "algorithm": "SHA-256 over exact file bytes. Totals deduplicate by digest within each set.",
+  "archive": {
+    "name": "evidence.tar.gz",
+    "bytes": 934837,
+    "sha256": "bc9a396eb2f9b39489cdf970b9e14c8f67b9c1eb2f88b97ae781caccbcfbe7bf"
+  },
+  "payload": {
+    "unique_files": 37,
+    "unique_bytes": 2388371
+  },
+  "source_set": {
+    "unique_files": 53,
+    "unique_bytes": 2773115
+  },
+  "source_and_payload_union": {
+    "unique_files": 57,
+    "unique_bytes": 2796863
+  },
+  "members": [
+    {
+      "member": "contact-polynomials/F5.json",
+      "source": "contact-polynomials/F5.json",
+      "bytes": 435701,
+      "sha256": "0fa5d75ef5f2d2964b13ab0aca5eaf3fe9e03be33625ff3603e09e65045b219d",
+      "transformation": "verbatim"
+    },
+    {
+      "member": "contact-polynomials/W5_1.json",
+      "source": "contact-polynomials/W5_1.json",
+      "bytes": 467323,
+      "sha256": "c3b66f58d772955f48fcdda81692c0a1d2d57a5a4bc97ca0f41578572c78f09e",
+      "transformation": "verbatim"
+    },
+    {
+      "member": "contact-polynomials/W5_2.json",
+      "source": "contact-polynomials/W5_2.json",
+      "bytes": 498980,
+      "sha256": "7079710b452dbd4df2da75fb08f05250b5b4dda8fdc7e7d9f1fcdfe94436cc30",
+      "transformation": "verbatim"
+    },
+    {
+      "member": "contact-polynomials/W5_3.json",
+      "source": "contact-polynomials/W5_3.json",
+      "bytes": 533613,
+      "sha256": "a70050eca85af1ca4da8a343dab95c5cf9503d7fa5812714d420119773c11399",
+      "transformation": "verbatim"
+    },
+    {
+      "member": "cyclic-witness/CANDIDATE.json",
+      "source": "cyclic-witness/CANDIDATE.json",
+      "bytes": 1493,
+      "sha256": "9e68a52db275b1aa4f0b42ee1ebcc6a523b3fa80930508d98ce3e7af39ec5c10",
+      "transformation": "verbatim"
+    },
+    {
+      "member": "cyclic-witness/INPUT.json",
+      "source": "cyclic-witness/INPUT.json",
+      "bytes": 2248,
+      "sha256": "9783b9fb21f5f3b67651b408c7809f0fa1b8307001ee23110a694351a3b292db",
+      "transformation": "verbatim"
+    },
+    {
+      "member": "cyclic-witness/check.py",
+      "source": "cyclic-witness/check.py",
+      "bytes": 10611,
+      "sha256": "83641b4cff98c365e418d5d82e108d6c6379d60e3e657c3ce38fbcab2ae24f4d",
+      "transformation": "verbatim"
+    },
+    {
+      "member": "cyclic-witness/check_cycle.py",
+      "source": "cyclic-witness/check_cycle.py",
+      "bytes": 5824,
+      "sha256": "cd63234f4cb942041c690f6e8c092d84815338503f171326c984e9a618ac0c22",
+      "transformation": "verbatim"
+    },
+    {
+      "member": "cyclic-witness/evidence/replay/CHECK.json",
+      "source": "cyclic-witness/evidence/replay/CHECK.json",
+      "bytes": 212407,
+      "sha256": "40714ca41af2c8467a724bcb7c30b2003b979f8af9b7dbcecf7a1b9f9bf02404",
+      "transformation": "verbatim"
+    },
+    {
+      "member": "equal-susceptibility-matrix/CHECK.json",
+      "source": "equal-susceptibility-matrix/CHECK.json",
+      "bytes": 18713,
+      "sha256": "ec37d82ce22c106cfd57d2d135be61d10b6250ddfc8746c172d5213f3618fce4",
+      "transformation": "verbatim"
+    },
+    {
+      "member": "equal-susceptibility-matrix/check.py",
+      "source": "equal-susceptibility-matrix/check.py",
+      "bytes": 3512,
+      "sha256": "6fd21c5fad9fd85fe3b0d3b21326dd94882d74ee4461e1134907429ef3cb9955",
+      "transformation": "verbatim"
+    },
+    {
+      "member": "equal-susceptibility-order17/ARGUMENT.md",
+      "source": "equal-susceptibility-order17/BLIND.md",
+      "bytes": 4535,
+      "sha256": "75ef902cc10457b525f4323ea9aea6b977456df312b1c42d7308c49818ecc3c5",
+      "transformation": "lines 18-69 inclusive"
+    },
+    {
+      "member": "equal-susceptibility-order17/check.py",
+      "source": "equal-susceptibility-order17/check.py",
+      "bytes": 1304,
+      "sha256": "c6d6377a1318d8b89b5405834a27fa8782d213b3d300630d6b1ed09ad6276de2",
+      "transformation": "verbatim"
+    },
+    {
+      "member": "unequal-susceptibility-hne0/ELIMINATION.md",
+      "source": "unequal-susceptibility-hne0/ELIMINATION.md",
+      "bytes": 9842,
+      "sha256": "b63ecaa572352ed45a61a260623be58fb1f3952c2c1a09a8da88b6ec4af7b068",
+      "transformation": "verbatim"
+    },
+    {
+      "member": "unequal-susceptibility-hne0/REDUCTION.md",
+      "source": "unequal-susceptibility-hne0/REDUCTION.md",
+      "bytes": 4789,
+      "sha256": "b4c604751e87f6cb7ecd8022b0a28f423f327f2b06e5ee3201b52ded4c20b53a",
+      "transformation": "verbatim"
+    },
+    {
+      "member": "unequal-susceptibility-hne0/RESULT.json",
+      "source": "unequal-susceptibility-hne0/RESULT.json",
+      "bytes": 42010,
+      "sha256": "07a381961c2e0f090ffcd16209500d9b6322f093378ded4577d317ccf323e4bf",
+      "transformation": "verbatim"
+    },
+    {
+      "member": "unequal-susceptibility-hne0/bernstein.py",
+      "source": "unequal-susceptibility-hne0/bernstein.py",
+      "bytes": 3692,
+      "sha256": "0541c76b4c0ae0e237f314d23abfe5aed4b7dd08c6e7d85fc810408d7d68bf31",
+      "transformation": "verbatim"
+    },
+    {
+      "member": "unequal-susceptibility-hne0/boundary_samples.cpp",
+      "source": "unequal-susceptibility-hne0/boundary_samples.cpp",
+      "bytes": 1671,
+      "sha256": "de175154a61581d9f80fa5df48577492c0dcff0e80bf479bd74d056e4b19278c",
+      "transformation": "verbatim"
+    },
+    {
+      "member": "unequal-susceptibility-hne0/check_reduction.py",
+      "source": "unequal-susceptibility-hne0/check_reduction.py",
+      "bytes": 3007,
+      "sha256": "855bc2c2026806be49a93ea123752de0c7ef69d340024de64a9aa42adfd1ac8b",
+      "transformation": "verbatim"
+    },
+    {
+      "member": "unequal-susceptibility-hne0/edge_orders.py",
+      "source": "unequal-susceptibility-hne0/edge_orders.py",
+      "bytes": 1219,
+      "sha256": "8c7d69a46124c79c814f3981733c54afc7d8dca935101af0dce0a9a150282be0",
+      "transformation": "verbatim"
+    },
+    {
+      "member": "unequal-susceptibility-hne0/elimination.cpp",
+      "source": "unequal-susceptibility-hne0/elimination.cpp",
+      "bytes": 9358,
+      "sha256": "e52c2fa6b2790a9949e741be8ca821e32f20b4653bfb0c455131b6a4e73015eb",
+      "transformation": "line 2: use relative output name in build example comment"
+    },
+    {
+      "member": "unequal-susceptibility-hne0/evidence.py",
+      "source": "unequal-susceptibility-hne0/evidence.py",
+      "bytes": 2792,
+      "sha256": "f2635dfe10024f9bff82177c8f6d74dd7fae98aa0b741dcb67be39871367b460",
+      "transformation": "verbatim"
+    },
+    {
+      "member": "unequal-susceptibility-hne0/fiber_algebra.cpp",
+      "source": "unequal-susceptibility-hne0/fiber_algebra.cpp",
+      "bytes": 3988,
+      "sha256": "b24dea1d267d7d954cb40e1ce875c39e30b3e079674f2a84f9cc661235feae74",
+      "transformation": "verbatim"
+    },
+    {
+      "member": "unequal-susceptibility-hne0/k_candidates.py",
+      "source": "unequal-susceptibility-hne0/k_candidates.py",
+      "bytes": 1742,
+      "sha256": "704816ae0654a0c7439a997b04c9c1e8d007612185f15b41814a0ef190d3de04",
+      "transformation": "verbatim"
+    },
+    {
+      "member": "unequal-susceptibility-hne0/lifts.py",
+      "source": "unequal-susceptibility-hne0/lifts.py",
+      "bytes": 577,
+      "sha256": "f2b6f7569aab7f2b62407f6021582e4be57eb520f27118a0978747c29d090a28",
+      "transformation": "verbatim"
+    },
+    {
+      "member": "unequal-susceptibility-hne0/local_bounds.py",
+      "source": "unequal-susceptibility-hne0/local_bounds.py",
+      "bytes": 4660,
+      "sha256": "5610eed8dc6ee34a187399628a997b04795c3945169757f2c708107fa79511aa",
+      "transformation": "verbatim"
+    },
+    {
+      "member": "unequal-susceptibility-hne0/match_lifts.py",
+      "source": "unequal-susceptibility-hne0/match_lifts.py",
+      "bytes": 4121,
+      "sha256": "c294a84a05f458b913184afc6f8398e676fa9aec4f804ee09e98df5dea6bfae9",
+      "transformation": "verbatim"
+    },
+    {
+      "member": "unequal-susceptibility-hne0/modular_gcd.cpp",
+      "source": "unequal-susceptibility-hne0/modular_gcd.cpp",
+      "bytes": 5715,
+      "sha256": "eb25359ab579fae6ca731c9d2f94c887d2530c23efac420764caea20f25c237d",
+      "transformation": "verbatim"
+    },
+    {
+      "member": "unequal-susceptibility-hne0/projection.py",
+      "source": "unequal-susceptibility-hne0/projection.py",
+      "bytes": 5275,
+      "sha256": "633ad66e48fff2c74561b68ecfd6eb09af8ee6b1d2050e82f66927ffc1a346e2",
+      "transformation": "verbatim"
+    },
+    {
+      "member": "unequal-susceptibility-hne0/recover.cpp",
+      "source": "unequal-susceptibility-hne0/recover.cpp",
+      "bytes": 4593,
+      "sha256": "ee4139de411f7c9f0d6a7c11c218c66255fadf98d5f1c1070918393ea0224324",
+      "transformation": "verbatim"
+    },
+    {
+      "member": "unequal-susceptibility-hne0/reproduce-packet.sh",
+      "source": "unequal-susceptibility-hne0/reproduce.sh",
+      "bytes": 2702,
+      "sha256": "9b45826d67287ed868f6f2a9ba7cb194c6a260eecffb21da7d2af603224e0503",
+      "transformation": "omit the two historical prose-file checksum lines"
+    },
+    {
+      "member": "unequal-susceptibility-hne0/residual_factors.py",
+      "source": "unequal-susceptibility-hne0/residual_factors.py",
+      "bytes": 936,
+      "sha256": "7bd278f2b465a1d185d65c51e7a0dbed6a765889e8f17824bcc37c505ab59f61",
+      "transformation": "verbatim"
+    },
+    {
+      "member": "unequal-susceptibility-hne0/t_zero.cpp",
+      "source": "unequal-susceptibility-hne0/t_zero.cpp",
+      "bytes": 2645,
+      "sha256": "87d4e56e4ee163d2189d7f8d2603caf2eb402cf074752ca6f78ede3569d18de9",
+      "transformation": "verbatim"
+    },
+    {
+      "member": "unequal-susceptibility-hne0/triangular.py",
+      "source": "unequal-susceptibility-hne0/triangular.py",
+      "bytes": 4461,
+      "sha256": "5c50e21ea12017926772d47a04ca60f655db702565b46878c074312ec3c84062",
+      "transformation": "verbatim"
+    },
+    {
+      "member": "witness-certificate/ARGUMENT.md",
+      "source": "witness-certificate/STAGE1.md",
+      "bytes": 7153,
+      "sha256": "14e44a805628ec1e8dd8cc920987ff48c87f5cb3959fb3a5a0ae3d38ab22d2fb",
+      "transformation": "lines 28-124 inclusive"
+    },
+    {
+      "member": "witness-certificate/independent.py",
+      "source": "witness-certificate/independent.py",
+      "bytes": 9616,
+      "sha256": "ff85a8ef542edf824a1ad517a69c3f99a152307e68e0ceb0b9997eb70ea002b4",
+      "transformation": "verbatim"
+    },
+    {
+      "member": "witness-certificate/stage1-results.json",
+      "source": "witness-certificate/stage1-results.json",
+      "bytes": 55543,
+      "sha256": "7b1b58f1b872e8ee0148e0080fcde8de59c6a16f6fabc9eaa17c4a65f59750e9",
+      "transformation": "verbatim"
+    }
+  ],
+  "source_files": {
+    "contact-polynomials/F5.json": {
+      "claim": "unequal",
+      "bytes": 435701,
+      "sha256": "0fa5d75ef5f2d2964b13ab0aca5eaf3fe9e03be33625ff3603e09e65045b219d"
+    },
+    "contact-polynomials/REPORT.md": {
+      "claim": "definitions",
+      "bytes": 10652,
+      "sha256": "c6071429997ff52d6aedff6f0885f6fa05f013bfad67514e95c523e6ced800e2"
+    },
+    "contact-polynomials/THEORY.md": {
+      "claim": "definitions",
+      "bytes": 7422,
+      "sha256": "9c63d2d1015e53ad1689e6e5e08bf31df7763b7a9c70e18cfdd2430d05322e3a"
+    },
+    "contact-polynomials/W5_1.json": {
+      "claim": "unequal",
+      "bytes": 467323,
+      "sha256": "c3b66f58d772955f48fcdda81692c0a1d2d57a5a4bc97ca0f41578572c78f09e"
+    },
+    "contact-polynomials/W5_2.json": {
+      "claim": "unequal",
+      "bytes": 498980,
+      "sha256": "7079710b452dbd4df2da75fb08f05250b5b4dda8fdc7e7d9f1fcdfe94436cc30"
+    },
+    "contact-polynomials/W5_3.json": {
+      "claim": "unequal",
+      "bytes": 533613,
+      "sha256": "a70050eca85af1ca4da8a343dab95c5cf9503d7fa5812714d420119773c11399"
+    },
+    "cyclic-witness/CANDIDATE.json": {
+      "claim": "witness",
+      "bytes": 1493,
+      "sha256": "9e68a52db275b1aa4f0b42ee1ebcc6a523b3fa80930508d98ce3e7af39ec5c10"
+    },
+    "cyclic-witness/INPUT.json": {
+      "claim": "witness",
+      "bytes": 2248,
+      "sha256": "9783b9fb21f5f3b67651b408c7809f0fa1b8307001ee23110a694351a3b292db"
+    },
+    "cyclic-witness/PROOF.md": {
+      "claim": "witness",
+      "bytes": 7441,
+      "sha256": "b0ea7b07f6bdda66580b3743876be0753d814b673969c039fd7f8bb6d5ee65d1"
+    },
+    "cyclic-witness/check.py": {
+      "claim": "witness",
+      "bytes": 10611,
+      "sha256": "83641b4cff98c365e418d5d82e108d6c6379d60e3e657c3ce38fbcab2ae24f4d"
+    },
+    "cyclic-witness/check_cycle.py": {
+      "claim": "witness",
+      "bytes": 5824,
+      "sha256": "cd63234f4cb942041c690f6e8c092d84815338503f171326c984e9a618ac0c22"
+    },
+    "cyclic-witness/evidence/replay/CHECK.json": {
+      "claim": "witness",
+      "bytes": 212407,
+      "sha256": "40714ca41af2c8467a724bcb7c30b2003b979f8af9b7dbcecf7a1b9f9bf02404"
+    },
+    "boundary-orders/REPORT.md": {
+      "claim": "unequal",
+      "bytes": 20943,
+      "sha256": "1c5e0aba4d3961090eba521229eb7bdb5e9f5a12773f258663151b0b34d833ca"
+    },
+    "residue-fibres/REPORT.md": {
+      "claim": "unequal",
+      "bytes": 22044,
+      "sha256": "cf1cda91179ac92a9078ffc51950b83fe3377f34a3497dec7a993e54de0939de"
+    },
+    "residue-fibres/fibres.json": {
+      "claim": "unequal",
+      "bytes": 33519,
+      "sha256": "091cbf1935c723b363b29ea5208efc09aef6c1eb753ca7d79028fc220f870453"
+    },
+    "equal-susceptibility-matrix/CHECK.json": {
+      "claim": "equal",
+      "bytes": 18713,
+      "sha256": "ec37d82ce22c106cfd57d2d135be61d10b6250ddfc8746c172d5213f3618fce4"
+    },
+    "equal-susceptibility-matrix/REPORT.md": {
+      "claim": "equal",
+      "bytes": 11976,
+      "sha256": "f84d3f01161966bcaa12e7347deaa8b1aa26056ba08a31623408a7d440ed6311"
+    },
+    "equal-susceptibility-matrix/check.py": {
+      "claim": "equal",
+      "bytes": 3512,
+      "sha256": "6fd21c5fad9fd85fe3b0d3b21326dd94882d74ee4461e1134907429ef3cb9955"
+    },
+    "model-assumptions/VERIFY-B.md": {
+      "claim": "definitions",
+      "bytes": 3892,
+      "sha256": "4179bd1161e34d76f50efeb11e7ae82b9746941fb28c3d04809a32092d08e57f"
+    },
+    "equal-susceptibility-order17/BLIND.md": {
+      "claim": "equal",
+      "bytes": 6711,
+      "sha256": "bae14b72ea098d635608dad24f9944234225395b5e9d7745cd980655fe16ac7f"
+    },
+    "equal-susceptibility-order17/REPORT.md": {
+      "claim": "equal",
+      "bytes": 9949,
+      "sha256": "2d82b7bf4261ba7932f32ee15e914068c10f47550bc09219f7c60db74a890d97"
+    },
+    "equal-susceptibility-order17/check.py": {
+      "claim": "equal",
+      "bytes": 1304,
+      "sha256": "c6d6377a1318d8b89b5405834a27fa8782d213b3d300630d6b1ed09ad6276de2"
+    },
+    "unequal-susceptibility-hne0/ELIMINATION.md": {
+      "claim": "unequal",
+      "bytes": 9842,
+      "sha256": "b63ecaa572352ed45a61a260623be58fb1f3952c2c1a09a8da88b6ec4af7b068"
+    },
+    "unequal-susceptibility-hne0/PHASE1.md": {
+      "claim": "unequal",
+      "bytes": 3903,
+      "sha256": "05679985ae289e2005cc01693ce106cbdaffd6352d06343f1768f5d7556eae9b"
+    },
+    "unequal-susceptibility-hne0/REDUCTION.md": {
+      "claim": "unequal",
+      "bytes": 4789,
+      "sha256": "b4c604751e87f6cb7ecd8022b0a28f423f327f2b06e5ee3201b52ded4c20b53a"
+    },
+    "unequal-susceptibility-hne0/REPORT.md": {
+      "claim": "unequal",
+      "bytes": 10778,
+      "sha256": "58e6744c15689bc3c215525b3ff4f3676f6fc56bb14f399dc6f9770de8bca299"
+    },
+    "unequal-susceptibility-hne0/RESULT.json": {
+      "claim": "unequal",
+      "bytes": 42010,
+      "sha256": "07a381961c2e0f090ffcd16209500d9b6322f093378ded4577d317ccf323e4bf"
+    },
+    "unequal-susceptibility-hne0/bernstein.py": {
+      "claim": "unequal",
+      "bytes": 3692,
+      "sha256": "0541c76b4c0ae0e237f314d23abfe5aed4b7dd08c6e7d85fc810408d7d68bf31"
+    },
+    "unequal-susceptibility-hne0/boundary_samples.cpp": {
+      "claim": "unequal",
+      "bytes": 1671,
+      "sha256": "de175154a61581d9f80fa5df48577492c0dcff0e80bf479bd74d056e4b19278c"
+    },
+    "unequal-susceptibility-hne0/check_reduction.py": {
+      "claim": "unequal",
+      "bytes": 3007,
+      "sha256": "855bc2c2026806be49a93ea123752de0c7ef69d340024de64a9aa42adfd1ac8b"
+    },
+    "unequal-susceptibility-hne0/compare_unblinded.py": {
+      "claim": "unequal",
+      "bytes": 4726,
+      "sha256": "527cec3618a054607ad6f17cc50a23725c796b258a1fd7ad2af312f87ec292a1"
+    },
+    "unequal-susceptibility-hne0/edge_orders.py": {
+      "claim": "unequal",
+      "bytes": 1219,
+      "sha256": "8c7d69a46124c79c814f3981733c54afc7d8dca935101af0dce0a9a150282be0"
+    },
+    "unequal-susceptibility-hne0/elimination.cpp": {
+      "claim": "unequal",
+      "bytes": 9363,
+      "sha256": "a56450474f45826ba01c457a2353fa5a5c129efdb5cb1d43825f5604b063a606"
+    },
+    "unequal-susceptibility-hne0/evidence.py": {
+      "claim": "unequal",
+      "bytes": 2792,
+      "sha256": "f2635dfe10024f9bff82177c8f6d74dd7fae98aa0b741dcb67be39871367b460"
+    },
+    "unequal-susceptibility-hne0/fiber_algebra.cpp": {
+      "claim": "unequal",
+      "bytes": 3988,
+      "sha256": "b24dea1d267d7d954cb40e1ce875c39e30b3e079674f2a84f9cc661235feae74"
+    },
+    "unequal-susceptibility-hne0/k_candidates.py": {
+      "claim": "unequal",
+      "bytes": 1742,
+      "sha256": "704816ae0654a0c7439a997b04c9c1e8d007612185f15b41814a0ef190d3de04"
+    },
+    "unequal-susceptibility-hne0/lifts.py": {
+      "claim": "unequal",
+      "bytes": 577,
+      "sha256": "f2b6f7569aab7f2b62407f6021582e4be57eb520f27118a0978747c29d090a28"
+    },
+    "unequal-susceptibility-hne0/local_bounds.py": {
+      "claim": "unequal",
+      "bytes": 4660,
+      "sha256": "5610eed8dc6ee34a187399628a997b04795c3945169757f2c708107fa79511aa"
+    },
+    "unequal-susceptibility-hne0/match_lifts.py": {
+      "claim": "unequal",
+      "bytes": 4121,
+      "sha256": "c294a84a05f458b913184afc6f8398e676fa9aec4f804ee09e98df5dea6bfae9"
+    },
+    "unequal-susceptibility-hne0/modular_gcd.cpp": {
+      "claim": "unequal",
+      "bytes": 5715,
+      "sha256": "eb25359ab579fae6ca731c9d2f94c887d2530c23efac420764caea20f25c237d"
+    },
+    "unequal-susceptibility-hne0/projection.py": {
+      "claim": "unequal",
+      "bytes": 5275,
+      "sha256": "633ad66e48fff2c74561b68ecfd6eb09af8ee6b1d2050e82f66927ffc1a346e2"
+    },
+    "unequal-susceptibility-hne0/recover.cpp": {
+      "claim": "unequal",
+      "bytes": 4593,
+      "sha256": "ee4139de411f7c9f0d6a7c11c218c66255fadf98d5f1c1070918393ea0224324"
+    },
+    "unequal-susceptibility-hne0/reproduce.sh": {
+      "claim": "unequal",
+      "bytes": 2925,
+      "sha256": "6424edd16cc728181e1bd6779a0b3129c235ffd774fbfeadc73189f1581549b4"
+    },
+    "unequal-susceptibility-hne0/residual_factors.py": {
+      "claim": "unequal",
+      "bytes": 936,
+      "sha256": "7bd278f2b465a1d185d65c51e7a0dbed6a765889e8f17824bcc37c505ab59f61"
+    },
+    "unequal-susceptibility-hne0/t_zero.cpp": {
+      "claim": "unequal",
+      "bytes": 2645,
+      "sha256": "87d4e56e4ee163d2189d7f8d2603caf2eb402cf074752ca6f78ede3569d18de9"
+    },
+    "unequal-susceptibility-hne0/triangular.py": {
+      "claim": "unequal",
+      "bytes": 4461,
+      "sha256": "5c50e21ea12017926772d47a04ca60f655db702565b46878c074312ec3c84062"
+    },
+    "witness-certificate/REPORT.md": {
+      "claim": "witness",
+      "bytes": 10846,
+      "sha256": "31ac120d216e4f7724b45a2359ff1058e19f82dd6617ed4c719873be7eee9932"
+    },
+    "witness-certificate/STAGE1.md": {
+      "claim": "witness",
+      "bytes": 10474,
+      "sha256": "c182c60151f867131162c6629aab736bab55ce61c5e4405dcfeb0df49d56d0f5"
+    },
+    "witness-certificate/compare_stage2.py": {
+      "claim": "witness",
+      "bytes": 2960,
+      "sha256": "975f66d0f253af85bed96ba8247d20e78f2dcd2c5d0da8f6a6a33a0fdb56a0b7"
+    },
+    "witness-certificate/independent.py": {
+      "claim": "witness",
+      "bytes": 9616,
+      "sha256": "ff85a8ef542edf824a1ad517a69c3f99a152307e68e0ceb0b9997eb70ea002b4"
+    },
+    "witness-certificate/stage1-results.json": {
+      "claim": "witness",
+      "bytes": 55543,
+      "sha256": "7b1b58f1b872e8ee0148e0080fcde8de59c6a16f6fabc9eaa17c4a65f59750e9"
+    },
+    "witness-certificate/stage2-comparison.json": {
+      "claim": "witness",
+      "bytes": 5560,
+      "sha256": "58798082a596025bd85d4e017245da632c7115ffdd597938d350d6b47108808c"
+    },
+    "witness-certificate/stage2-replay.json": {
+      "claim": "witness",
+      "bytes": 212408,
+      "sha256": "87feb42e2c345c27671b01a93e0f919252b726a2b8f1d6ce39c45b9c2bfbe5bc"
+    }
+  },
+  "regenerated_only": {
+    "exact0-edges": "96edfd33e7e7ddee6b0f51b46c6a9c44840b95175870c984a6ccf242e77b1d7d",
+    "exact0-jets": "a515e0bf9c2b605cec154fee442ae80755cf72fdeb2fe3979140209b8f6ac90f",
+    "exact1-edges": "029e3705a30e1033f746fca9294350bebd105e7814f19ee2c703e7f4bd8b496a",
+    "exact1-jets": "971883abca7162b9e8e481bd5b3a81ea95fc615b5a6f38a706320241b1feacb5",
+    "first0": "9bf3c3e6ecbe8b77a5535d346e84d09242e45e52c7bbee14d5884845ec50ce42",
+    "first1": "27e67685a08d39d41fe58a93d942138cbddae4041cf26c49a533d7db6d1a9ea9",
+    "first2": "3ae83ec6008f7495372c18cd16a43f4ee3b95d365759355d3440062ae6b10d0e",
+    "lifts.json": "ae359ac1c3d13d3330bbdc67526bc7cdc292e99112af6f329b430cfbc4377b94",
+    "polynomial0": "7213535eaa8925261905b570bd73fe92c09078f3f2a8883b64e3829166b23a78",
+    "polynomial1": "87056870bc1458829f6704a635bdd70138cbea49bb68091bed1c1d70cea556ae",
+    "residual-gcd": "8b32d048ef91e5ffd40dcfe4579a6ce75ff02827b407cfedb5ed123c4be133ea"
+  }
+}

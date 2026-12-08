@@ -17,11 +17,11 @@
 \DeclareMathOperator{\ord}{ord}
 \title{Identifying infection stages, infectivity weights,\\and initial states from incidence}
 \author{Tatsuhiko Takimoto\\Independent researcher}
-\date{Version 1.1.0 --- 2026-11-26}
+\date{Version 1.2.0}
 \begin{document}
 \maketitle
 \begin{abstract}
-A staged SIR model with a common progression rate can assign a different infectivity weight to each infection stage. We prove that its complete noiseless incidence germ in the same physical time and the known total population determine the number of stages, both rates, all infectivity weights, and every initial state, provided both true and competing models have strictly positive rates, weights, and initial states, with the first weight normalized to one. The true and competing stage numbers range over all finite positive integers. In particular, no exceptional positive true points remain in the equal-infectivity model. The proof establishes Zariski density of each positive trajectory after eliminating the removed compartment. A logarithmic first integral forces the algebraic closure to contain the equilibrium line; a boundary argument using relations among Jordan-chain invariants excludes every proper closure of dimension at least two. Polynomial chain consistency then connects the nonlinear incidence observation to a transfer-function identity, which determines the hidden chain. Exact finite checks supplement the proof. For a broader positive compartment feedback class, we also give sharp output-germ jet orders 4, 8, 11, and 15 when one infectious order is one and the other ranges from one to four.
+A staged SIR model with a common progression rate can assign a different infectivity weight to each infection stage. We prove that its complete noiseless incidence germ in the same physical time and the known total population determine the number of stages, both rates, all infectivity weights, and every initial state, provided both true and competing models have strictly positive rates, weights, and initial states, with the first weight normalized to one. The true and competing stage numbers range over all finite positive integers. In particular, no exceptional positive true points remain in the equal-infectivity model. The proof establishes Zariski density of each positive trajectory after eliminating the removed compartment. A logarithmic first integral forces the algebraic closure to contain the equilibrium line; a boundary argument using relations among Jordan-chain invariants excludes every proper closure of dimension at least two. Polynomial chain consistency then connects the nonlinear incidence observation to a transfer-function identity, which determines the hidden chain. Exact finite checks supplement the proof. For a broader positive compartment feedback class, we also give sharp output-germ jet orders 4, 8, 11, 15, and 18 when one infectious order is one and the other ranges from one to five.
 \end{abstract}
 
 \section{The question and the observation}
@@ -429,11 +429,11 @@ The last expression denotes a polynomial identity, including at $X=0$. Restricti
 The identification theorem uses a complete analytic germ and allows every
 finite competing order. For a fixed pair of small orders, a finite list of
 exact derivatives already determines the output germ. We give sharp bounds
-in a larger compartment class, and then restrict the upper bounds to the
+in a larger compartment class, and then apply the first four upper bounds to the
 weighted chains of Theorem~\ref{thm:main}.
 
 \subsection{Model class and quantifiers}
-Fix a real population $N>0$. Let $\mathcal M_d(N)$ consist of systems
+Fix a common known real population $N>0$. Let $\mathcal M_d(N)$ consist of systems
 \begin{equation}\label{eq:fjmodel}
  \dot S=-y,\qquad \dot X=KX+e_1y,\qquad
  \dot R=-\mathbf1^TKX,\qquad y=\beta SCX,
@@ -463,7 +463,7 @@ $(K,e_1)$ is controllable and $(C,K)$ is observable. This separate use of
 For every real $N>0$,
 \[
  B_N(1,1)=4,\qquad B_N(1,2)=8,\qquad
- B_N(1,3)=11,\qquad B_N(1,4)=15.
+ B_N(1,3)=11,\qquad B_N(1,4)=15,\qquad B_N(1,5)=18.
 \]
 The upper bounds hold for all pairs in the indicated classes, including
 nonminimal realizations. For each entry $b$, there is a pair with both
@@ -473,8 +473,8 @@ $y_L^{(b)}(0)\ne y_R^{(b)}(0)$.
 
 The proof below separates analytic reductions from finite algebraic
 certificates. The certificate dependencies and replay entry points are
-listed in \texttt{FINITE-JET-REPRODUCE.md}; the numerical values alone are
-not a proof of the universal upper bounds.
+listed in \texttt{FINITE-JET-REPRODUCE.md} for $m\le4$ and in
+\path{extensions/sharp15/REPRODUCE.md} for $m=5$.
 
 \subsection{Two reductions}
 \begin{lemma}[Changing population without changing time]\label{lem:fjscale}
@@ -655,7 +655,7 @@ obligations, not modular root counts alone, justify the global exclusion.
 
 Lemma~\ref{lem:fjcontact} converts output orders $8,11,15$ to residual
 orders $7,9,12$. Lemma~\ref{lem:fjelim} and the polynomial identity
-\eqref{eq:fjideal} prove the four upper bounds.
+\eqref{eq:fjideal} prove the first four upper bounds.
 
 \subsection{Witnesses and sharpness}
 For $m=1$, the two tuples $(\beta,k,S(0),X(0),R(0))$ are
@@ -675,7 +675,8 @@ $m$&base $N$&equal through&first difference&certificate type\\\midrule
 1&4&3&4&rational pair and polynomial identity\\
 2&12&7&8&cubic number field\\
 3&100&10&11&isolated root of eight equations\\
-4&100&14&15&isolated root of three equations\\\bottomrule
+4&100&14&15&isolated root of three equations\\
+5&100&17&18&interval root and cyclic realization\\\bottomrule
 \end{tabular}
 \end{center}
 For $m=2$ the real embedding is the unique real root of
@@ -715,8 +716,11 @@ A single such root suffices; a classification of every solution of the
 eleven-contact equations is unnecessary for the lower bound.
 
 Finally Lemma~\ref{lem:fjscale}, with $a=N/N_{\rm base}$, transports
-each witness to every real $N>0$. Together with the upper bounds this
-proves Theorem~\ref{thm:fjsharp}.
+these four witnesses to every real $N>0$. Together with the preceding
+upper bounds this proves the first four entries of Theorem~\ref{thm:fjsharp}.
+
+\subsubsection{The five-state comparison}\label{sec:fjfive}
+\input{extensions/sharp15/proof.tex}
 
 \subsection{What the bounds imply for weighted chains}
 \begin{corollary}[A bounded-order comparison within the weighted class]\label{cor:fjW}
@@ -740,7 +744,7 @@ For the larger class~\eqref{eq:fjmodel}, equality of germs alone does not
 assert recovery of every entry of $K,C$ or every physical state. Conversely,
 the lower-bound witnesses above need not be common-rate weighted chains.
 Their sharpness therefore does not establish sharpness within that smaller
-class for $m=2,3,4$. The rational $m=1$ witness is already in the weighted
+class for $m=2,3,4,5$. The rational $m=1$ witness is already in the weighted
 class and gives sharpness four for that comparison. The table also supplies
 no bound for all pairs whose two orders are at most four, nor a uniform
 finite bound over unrestricted competing orders. These are statements
